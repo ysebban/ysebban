@@ -11,8 +11,8 @@
 **[Red Tetris](https://github.com/gamer0ver94/Red-Tetris/tree/final_backend/src/server)** · Tetris multijoueur en ligne, projet 42 en binôme.
 J'ai développé tout le serveur de jeu (TypeScript, Fastify, Socket.IO), avec des tests unitaires et d'intégration, la documentation AsyncAPI, le Makefile et les Dockerfile. [Jouer](https://sebbanyo.fr/tetris/)
 
-**OpenLarbin** · Qwen3 4B adapté avec LoRA (MLX) pour répondre avec humour.
-Deux versions ont presque la même perplexité, mais l'une envoie des GIF partout et l'autre presque jamais. [Voir les résultats](https://sebbanyo.fr/#evaluation)
+**OpenLarbin** · Qwen3 4B adapté avec LoRA (MLX) au dialogue en français, entraîné sur un Mac de 16 Go.
+Les adaptations prédisent bien mieux les réponses de référence que le modèle de base, mais leurs réponses deviennent moins variées.
 
 **[DSLR](https://github.com/ysebban/dslr)** · Régression logistique un contre tous, codée sans bibliothèque de ML (projet 42).
 
