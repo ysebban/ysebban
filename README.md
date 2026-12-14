@@ -12,7 +12,7 @@
 J'ai développé tout le serveur de jeu (TypeScript, Fastify, Socket.IO), avec des tests unitaires et d'intégration, la documentation AsyncAPI, le Makefile et les Dockerfile. [Jouer](https://sebbanyo.fr/tetris/)
 
 **OpenLarbin** · Qwen3 4B adapté avec LoRA (MLX) au dialogue en français, entraîné sur un Mac de 16 Go.
-Les adaptations prédisent bien mieux les réponses de référence que le modèle de base, mais leurs réponses deviennent moins variées.
+Les adaptations prédisent bien mieux les réponses de référence (perplexité de 47 à 10,3). La mesure de diversité de mon premier rapport était biaisée : je la refais à longueur de texte comparable.
 
 **[DSLR](https://github.com/ysebban/dslr)** · Régression logistique un contre tous, codée sans bibliothèque de ML (projet 42).
 
